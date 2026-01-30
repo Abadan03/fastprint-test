@@ -36,7 +36,7 @@ FastPrint Product Management System
 - Atau, bisa menjalankan `php artisan migrate` jika ingin menggunakan migrasi bersih.
 
 ### Instalasi Project 🚀
-*Dengan asumsi project sudah di clone atau di download lalu di extract.
+**Dengan asumsi project sudah di clone atau di download lalu di extract**.
 - Composer Install (root project)
 - npm install && npm run build (root project)
 - cp .env.example .env
